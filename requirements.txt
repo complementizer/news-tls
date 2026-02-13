@@ -6,3 +6,6 @@ arrow>=0.13.1
 spacy>=2.1.4
 matplotlib>=3.0.3
 markov_clustering==0.0.6.dev
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-ollama>=0.2.0
